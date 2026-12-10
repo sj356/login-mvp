@@ -10,7 +10,7 @@ class LoginServiceTest {
     void testValidLogin() {                                   // AC-1
         String token = service.login("admin", "password123");
         assertNotNull(token);
-        assertTrue(token.startsWith("TOKEN-"));
+        assertTrue(token.startsWith("TOKEN-admin-"));        // AC-1-1 变更后断言
     }
 
     @Test
